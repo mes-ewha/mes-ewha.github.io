@@ -14,7 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Bootstrap core CSS -->
-  <link href="{{ site.baseurl }}/assets/css/main.css" rel="stylesheet" />
+  <link href="{{ site.baseurl }}/assets/css/main.css{% if page.url == '/members/' %}?v={{ site.time | date: '%s' }}{% endif %}" rel="stylesheet" />
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
 </head>
