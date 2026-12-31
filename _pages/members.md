@@ -83,7 +83,7 @@ permalink: /members/
         <p class="text-muted mb-2">Undergraduate Student</p>
         <p class="mb-1">
           <i class="fas fa-envelope mr-1 text-secondary"></i>
-          <a href="mailto:cac66@ewhain.net">cac66@ewhain.net</a>
+          <a href="mailto:cac66@ewha.ac.kr">cac66@ewha.ac.kr</a>
         </p>
         <p class="mb-0">
           <i class="fas fa-book mr-1 text-secondary"></i>
