@@ -94,3 +94,20 @@ permalink: /members/
   </div>
 </div>
 
+<!-- Member: Gaeun Kim -->
+<div class="card mb-4 border-0 shadow member-card">
+  <div class="card-body">
+    <div class="d-flex align-items-center member-card-content">
+      <img
+        src="{{ site.baseurl }}/assets/img/members/u2_gekim.jpg"
+        alt="Gaeun Kim"
+        class="rounded mr-4 flex-shrink-0 member-photo"
+        style="width: 120px; height: 150px; object-fit: cover;"
+      />
+      <div class="member-info">
+        <h5 class="mb-1">Gaeun Kim</h5>
+      </div>
+    </div>
+  </div>
+</div>
+
