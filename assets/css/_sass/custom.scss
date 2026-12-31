@@ -75,9 +75,27 @@ h1, h2, h3, h4, h5, h6 {
   height: 450px;
 }
 
-/* Members page: prevent long names/emails/URLs and fixed-size portraits from
-   overflowing on narrow phones while preserving the horizontal card layout on
-   wider screens. */
+/* Members page: avoid full-width cards while allowing contact details to wrap. */
+.members-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 992px) {
+  .members-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: none;
+  }
+
+  .member-card--faculty,
+  .members-group-heading {
+    grid-column: 1 / -1;
+  }
+}
+
 .member-card {
   overflow: hidden;
 }
@@ -128,14 +146,16 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+/* Shared accent for Research and Members boxes. */
+.research-area .card,
+.member-card {
+  border-left: 4px solid #1B3022 !important;
+}
+
 /* Research page */
 .research-overview .lead {
   color: #2f3f35;
   font-weight: 400;
-}
-
-.research-area .card {
-  border-left: 4px solid #1B3022 !important;
 }
 
 .research-area h5 {

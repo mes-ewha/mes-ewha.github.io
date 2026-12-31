@@ -12,9 +12,10 @@ permalink: /members/
   Place member photo in /assets/img/members/ folder.
 ================================================================ -->
 
+<div class="members-grid">
 <!-- Member: Jiwon Kim -->
-<div class="card mb-4 border-0 shadow member-card">
-  <div class="card-body">
+<div class="card border-0 shadow-sm member-card member-card--faculty">
+  <div class="card-body p-sm-4">
     <div class="d-flex align-items-center member-card-content">
       <img
         src="{{ site.baseurl }}/assets/img/members/jwkim.jpg"
@@ -42,9 +43,10 @@ permalink: /members/
   </div>
 </div>
 
+<h3 class="h5 mb-0 members-group-heading">M.S. Students</h3>
 <!-- Member: Hyowon An -->
-<div class="card mb-4 border-0 shadow member-card">
-  <div class="card-body">
+<div class="card border-0 shadow-sm member-card">
+  <div class="card-body p-sm-4">
     <div class="d-flex align-items-center member-card-content">
       <img
         src="{{ site.baseurl }}/assets/img/members/g1_hwan.JPG"
@@ -68,9 +70,10 @@ permalink: /members/
   </div>
 </div>
 
+<h3 class="h5 mb-0 members-group-heading">Undergraduate Students</h3>
 <!-- Member: Dahyun Wee -->
-<div class="card mb-4 border-0 shadow member-card">
-  <div class="card-body">
+<div class="card border-0 shadow-sm member-card">
+  <div class="card-body p-sm-4">
     <div class="d-flex align-items-center member-card-content">
       <img
         src="{{ site.baseurl }}/assets/img/members/u1_dhwee.png"
@@ -95,8 +98,8 @@ permalink: /members/
 </div>
 
 <!-- Member: Gaeun Kim -->
-<div class="card mb-4 border-0 shadow member-card">
-  <div class="card-body">
+<div class="card border-0 shadow-sm member-card">
+  <div class="card-body p-sm-4">
     <div class="d-flex align-items-center member-card-content">
       <img
         src="{{ site.baseurl }}/assets/img/members/u2_gekim.jpg"
@@ -118,5 +121,6 @@ permalink: /members/
       </div>
     </div>
   </div>
+</div>
 </div>
 
