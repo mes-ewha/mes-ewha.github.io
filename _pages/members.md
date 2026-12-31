@@ -43,7 +43,7 @@ permalink: /members/
   </div>
 </div>
 
-<h3 class="h5 mb-0 members-group-heading">M.S. Students</h3>
+<h3 class="sr-only members-group-heading">M.S. Students</h3>
 <!-- Member: Hyowon An -->
 <div class="card border-0 shadow-sm member-card">
   <div class="card-body p-sm-4">
@@ -70,7 +70,7 @@ permalink: /members/
   </div>
 </div>
 
-<h3 class="h5 mb-0 members-group-heading">Undergraduate Students</h3>
+<h3 class="sr-only members-group-heading">Undergraduate Students</h3>
 <!-- Member: Dahyun Wee -->
 <div class="card border-0 shadow-sm member-card">
   <div class="card-body p-sm-4">
