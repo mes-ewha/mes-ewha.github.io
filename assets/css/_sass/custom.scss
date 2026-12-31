@@ -75,7 +75,7 @@ h1, h2, h3, h4, h5, h6 {
   height: 450px;
 }
 
-/* Members page: avoid full-width cards while allowing contact details to wrap. */
+/* Members page: one card per row at every width. */
 .members-grid {
   display: grid;
   gap: 1.5rem;
@@ -86,16 +86,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (min-width: 992px) {
   .members-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: none;
-  }
-
-  .member-card--faculty {
-    grid-column: 1 / -1;
-  }
-
-  .members-group-heading + .member-card {
-    grid-column-start: 1;
   }
 }
 

@@ -14,7 +14,7 @@ permalink: /members/
 
 <div class="members-grid">
 <!-- Member: Jiwon Kim -->
-<div class="card border-0 shadow-sm member-card member-card--faculty">
+<div class="card border-0 shadow-sm member-card">
   <div class="card-body p-sm-4">
     <div class="d-flex align-items-center member-card-content">
       <img
@@ -43,7 +43,7 @@ permalink: /members/
   </div>
 </div>
 
-<h3 class="sr-only members-group-heading">M.S. Students</h3>
+<h3 class="sr-only">M.S. Students</h3>
 <!-- Member: Hyowon An -->
 <div class="card border-0 shadow-sm member-card">
   <div class="card-body p-sm-4">
@@ -59,7 +59,7 @@ permalink: /members/
         <p class="text-muted mb-2">M.S. Student</p>
         <p class="mb-1">
           <i class="fas fa-envelope mr-1 text-secondary"></i>
-          <a href="mailto:happyanniean@gmail.com">happyanniean@gmail.com</a>
+          <a href="mailto:hw12an@ewha.ac.kr">hw12an@ewha.ac.kr</a>
         </p>
         <p class="mb-0">
           <i class="fas fa-book mr-1 text-secondary"></i>
@@ -70,7 +70,7 @@ permalink: /members/
   </div>
 </div>
 
-<h3 class="sr-only members-group-heading">Undergraduate Students</h3>
+<h3 class="sr-only">Undergraduate Students</h3>
 <!-- Member: Dahyun Wee -->
 <div class="card border-0 shadow-sm member-card">
   <div class="card-body p-sm-4">
